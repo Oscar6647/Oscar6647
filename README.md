@@ -24,7 +24,7 @@ Hi I'm Oscar, Robotic and Digital Systems Engineer from Monterrey, Mexico. Curre
 # 🔭 Currently:
 Master's Student @ Kyushu Institute of Technology (Kyutech)<br>
 ADCS Team Member (Software Engineer): 🛰️ BIRDS RPM (KUMO)<br>
-Developing StarGazer
+Developing StarGazer <br>
 Solving the Coding Advent 2026 🎄:) 
 
 
